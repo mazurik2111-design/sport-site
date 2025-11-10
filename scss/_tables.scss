@@ -1,0 +1,7 @@
+.table-football {
+  @include result-table(true);
+}
+
+.table-basketball {
+  @include result-table(false);
+}

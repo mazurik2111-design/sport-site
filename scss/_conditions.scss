@@ -1,0 +1,13 @@
+$game-type: "home";
+
+.team-banner {
+  padding: 20px;
+  text-align: center;
+  color: white;
+
+  @if $game-type == "home" {
+    background-color: $football-color;
+  } @else {
+    background-color: $basketball-color;
+  }
+}

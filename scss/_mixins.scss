@@ -1,0 +1,19 @@
+@mixin result-table($winner: true) {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: center;
+
+  th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+  }
+
+  @if $winner == true {
+    background-color: $winner-bg;
+    color: $text-color;
+    font-weight: bold;
+  } @else {
+    background-color: $loser-bg;
+    color: $text-color;
+  }
+}

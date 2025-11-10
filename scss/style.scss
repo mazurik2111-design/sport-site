@@ -1,0 +1,21 @@
+@import "variables";
+@import "mixins";
+@import "conditions";
+@import "tables";
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+}
+
+header {
+  background-color: $tennis-color;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+section {
+  margin: 20px;
+}
